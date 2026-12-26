@@ -1,8 +1,10 @@
-### Jason Holloway
+![Jason Holloway. Finance leadership for the age of AI.](banner.png)
 
-CFO at Burkland Associates and [Claude Certified Architect - Professional](https://www.credly.com/badges/f3802401-68a9-4f5a-850b-b4cbb4ba4102/public_url).
+**CFO at Burkland Associates and [Claude Certified Architect - Professional](https://www.credly.com/badges/f3802401-68a9-4f5a-850b-b4cbb4ba4102/public_url).**
 
-My work is where finance leadership meets AI: pairing a CFO's judgment with Claude to build finance organizations that are solid, efficient and ready for the age of AI. Along the way I build practical tools with Claude and share the ones that might help someone else.
+Decades in finance, including VP Capital Markets at Digital Realty Trust through its IPO. Stanford GSB MBA.
+
+I pair that experience with Claude to build finance operations, and companies, that run leaner without giving up quality.
 
 **Free to use**
 
